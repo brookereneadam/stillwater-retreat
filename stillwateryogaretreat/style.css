@@ -171,3 +171,19 @@ h3{font-size:1.45rem}
 @media (max-width:900px){.outline{grid-template-columns:repeat(2,1fr)}}
 @media (max-width:560px){.outline{grid-template-columns:1fr}}
 .deposit{margin:14px 0 4px;padding-top:14px;border-top:1px solid rgba(255,255,255,.25);font-weight:400}
+
+/* rooms and prices */
+.table-scroll{overflow-x:auto;margin:24px 0 12px}
+.prices{width:100%;max-width:780px;border-collapse:collapse;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;font-variant-numeric:tabular-nums}
+.prices th,.prices td{padding:14px 20px;text-align:left;border-top:1px solid var(--line)}
+.prices thead th{border-top:0;background:var(--soft);font-size:.8rem;text-transform:uppercase;letter-spacing:.12em;font-weight:500;color:var(--pine)}
+.prices tbody th{font-weight:400}
+.prices tbody th .small{display:block;font-size:.85rem}
+.cards.two{grid-template-columns:repeat(2,1fr);margin-top:36px}
+.card p{margin:0 0 10px}
+.card p:last-child{margin-bottom:0}
+@media (max-width:900px){.cards.two{grid-template-columns:1fr}}
+@media (max-width:560px){.prices th,.prices td{padding:12px 12px}}
+
+/* host */
+.host-photo{display:block;width:160px;height:160px;object-fit:cover;object-position:50% 30%;border-radius:50%;margin:40px auto 18px;border:4px solid var(--surface);box-shadow:0 6px 24px rgba(30,42,41,.12)}
