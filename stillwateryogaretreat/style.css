@@ -100,6 +100,8 @@ h3{font-size:1.45rem}
 .gallery button:focus-visible{outline:2px solid var(--pine);outline-offset:3px}
 .gallery img{width:100%;height:100%;aspect-ratio:1;object-fit:cover;transition:transform .5s}
 .gallery li:first-child img{aspect-ratio:auto}
+.gallery li:last-child{grid-column:span 2}
+.gallery li:last-child img{aspect-ratio:2/1}
 .gallery button:hover img{transform:scale(1.04)}
 
 .lightbox{border:0;padding:0;background:transparent;max-width:min(92vw,1200px);max-height:90vh;overflow:visible}
