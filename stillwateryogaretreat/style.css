@@ -204,3 +204,7 @@ h3{font-size:1.45rem}
 .room-photo:has(img){border:0}
 .room-name .small{display:block}
 @media (max-width:560px){.room-photo{width:64px;height:52px}.room-photo span{font-size:.58rem;padding:0 4px}.room-cell{gap:10px}}
+.room-desc{display:block;font-size:.88rem;line-height:1.45;color:var(--muted);margin-top:3px;max-width:44ch}
+.prices .room-cell{align-items:flex-start}
+.prices th[scope="row"]{min-width:300px}
+@media (max-width:560px){.prices th[scope="row"]{min-width:0}.room-desc{font-size:.8rem}.prices th,.prices td{padding:12px 8px}.prices thead th{font-size:.68rem;letter-spacing:.08em}}
