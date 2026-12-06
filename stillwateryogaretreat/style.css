@@ -214,3 +214,8 @@ h3{font-size:1.45rem}
 .host h3{font-size:1.6rem;margin:0 0 10px}
 .host p{text-align:left;margin:0}
 @media (max-width:760px){.hosts{grid-template-columns:1fr;gap:40px}}
+.faq details .pack{padding:0 24px 20px;color:var(--muted)}
+.faq details .pack p{padding:0;margin:0 0 10px}
+.faq details .pack p:last-child{margin:0}
+.faq details .pack strong,.arrive-leave strong{color:var(--ink);font-weight:500}
+.arrive-leave{margin-top:18px}
