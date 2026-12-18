@@ -219,3 +219,13 @@ h3{font-size:1.45rem}
 .faq details .pack p:last-child{margin:0}
 .faq details .pack strong,.arrive-leave strong{color:var(--ink);font-weight:500}
 .arrive-leave{margin-top:18px}
+
+/* early bird, take-home, booking steps */
+.early-bird{display:inline-block;margin:22px 0 0;padding:9px 16px;border-radius:12px;background:var(--mist);color:var(--pine-deep);font-size:.98rem}
+.early-bird strong{font-weight:500}
+.takeaways li{border-top-color:var(--pine)}
+.steps{list-style:none;counter-reset:step;padding:0;margin:30px auto 0;max-width:560px;text-align:left}
+.steps li{counter-increment:step;display:flex;gap:16px;align-items:flex-start;margin-bottom:14px;font-size:1.08rem}
+.steps li::before{content:counter(step);flex:none;width:32px;height:32px;border-radius:50%;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.5);display:flex;align-items:center;justify-content:center;font-family:var(--serif);font-size:1.2rem;line-height:1}
+.steps li span{padding-top:3px}
+.join .join-note{font-size:1rem;color:#d6e6ea;margin:18px 0 0}
