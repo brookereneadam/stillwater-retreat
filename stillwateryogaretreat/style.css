@@ -293,3 +293,10 @@ body{overflow-x:clip}
 .room-main img[src*="alpine-2"]{object-position:40% 50%}
 .gallery li.wide{grid-column:span 2}
 .gallery li.wide img{aspect-ratio:2/1}
+
+/* sunset video */
+.lake-video{position:relative}
+.lake-video video{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:50% 45%;border-radius:var(--radius);background:var(--mist)}
+.video-toggle{position:absolute;right:16px;bottom:16px;width:46px;height:46px;border-radius:50%;border:1px solid rgba(255,255,255,.6);background:rgba(24,48,42,.7);color:#fff;font-size:1rem;line-height:1;cursor:pointer}
+.strip{grid-template-columns:repeat(4,1fr)}
+@media (max-width:900px){.strip{grid-template-columns:1fr 1fr}}

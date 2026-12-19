@@ -87,7 +87,10 @@
     <p class="eyebrow">The place</p>
     <h2>Wake up with the lake at your door</h2>
     <div class="feature-grid">
-      <figure class="tall"><img src="images/img_0697.jpg" alt="Calm blue lake reflecting snowy mountains, with the lake house's dock in the foreground" loading="lazy" width="1800" height="1350"></figure>
+      <figure class="lake-video">
+        <video src="video/lake-sunset.mp4" poster="images/lake-sunset-video.jpg" width="720" height="1280" muted loop playsinline preload="none" aria-label="Slow view across Donner Lake at sunset, with pink and orange clouds reflected in still water"></video>
+        <button type="button" class="video-toggle" aria-label="Play video"><span aria-hidden="true">▶</span></button>
+      </figure>
       <div class="feature-text">
         <p>The lake house sits on the northeast shore of Donner Lake, a few steps from a sandy beach and its own private dock. Mornings are still and glassy. Evenings glow gold over the peaks.</p>
         <p>August is high summer in the Sierra Nevada. The days are long and bright, the lake is at its warmest for swimming and paddleboarding, and the forest trails are clear of snow. Evenings stay light until around 8pm, perfect for slow dinners on the deck, and the clear mountain skies are made for stargazing.</p>
@@ -102,6 +105,7 @@
       </div>
     </div>
     <div class="strip">
+      <img src="images/img_0697.jpg" alt="Calm blue lake reflecting snowy mountains, with the lake house's dock in the foreground" loading="lazy" width="1800" height="1350">
       <img src="images/img_0698.jpg" alt="Deck chairs facing the lake on a sunny day" loading="lazy" width="1800" height="1350">
       <img src="images/img_0699.jpg" alt="Hot tub on the deck overlooking the lake and mountains" loading="lazy" width="1800" height="1350">
       <img src="images/img_0689.jpg" alt="Upper deck at dusk with pine trees and the lake below" loading="lazy" width="1800" height="1350">
@@ -406,6 +410,26 @@
   lb.querySelector('.lb-close').addEventListener('click', () => lb.close());
   lb.addEventListener('click', e => { if (e.target === lb) lb.close(); });
   lb.addEventListener('close', () => opener && opener.focus());
+
+  // sunset video: plays quietly while on screen, unless paused or reduced motion is on
+  const vid = document.querySelector('.lake-video video');
+  const vidBtn = document.querySelector('.video-toggle');
+  let vidWanted = !matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const vidLabel = () => {
+    vidBtn.setAttribute('aria-label', vid.paused ? 'Play video' : 'Pause video');
+    vidBtn.firstElementChild.textContent = vid.paused ? '▶' : '❚❚';
+  };
+  vid.muted = true;
+  vid.addEventListener('play', vidLabel);
+  vid.addEventListener('pause', vidLabel);
+  vidBtn.addEventListener('click', () => {
+    vidWanted = vid.paused;
+    vid.paused ? vid.play().catch(() => {}) : vid.pause();
+  });
+  new IntersectionObserver(([e]) => {
+    if (!e.isIntersecting) vid.pause();
+    else if (vidWanted) vid.play().catch(() => {});
+  }, {threshold: .25}).observe(vid);
 </script>
 </body>
 </html>
