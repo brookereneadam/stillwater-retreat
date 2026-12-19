@@ -289,3 +289,5 @@ body{overflow-x:clip}
 .room-main img[src*="donner-1"]{object-position:62% 50%}
 .book-ways strong{font-weight:500}
 .book-ways{margin-bottom:16px}
+.gallery img[src*="house-sunset"],.gallery img[src*="hot-tub"]{object-position:50% 65%}
+.room-main img[src*="alpine-2"]{object-position:40% 50%}
