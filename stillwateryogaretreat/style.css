@@ -313,5 +313,9 @@ body{overflow-x:clip}
   .feature-grid .place-photo{width:260px;margin:0 auto}
   .place-photo img{position:static;height:auto}
 }
-/* keep the whole video in view when the page opens */
-@media (min-width:901px){.hero-img.lake-video{align-self:start;width:100%;max-width:max(300px,calc((100vh - 170px)*.747));justify-self:end}}
+/* tall hero video: as tall as the text on desktop, its full natural shape on small screens */
+.lake-video video{aspect-ratio:9/16}
+@media (min-width:901px){
+  .hero-img.lake-video{align-self:stretch}
+  .lake-video video{position:absolute;inset:0;height:100%;aspect-ratio:auto}
+}
