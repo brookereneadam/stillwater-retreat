@@ -291,3 +291,5 @@ body{overflow-x:clip}
 .book-ways{margin-bottom:16px}
 .gallery img[src*="house-sunset"],.gallery img[src*="hot-tub"]{object-position:50% 65%}
 .room-main img[src*="alpine-2"]{object-position:40% 50%}
+.gallery li.wide{grid-column:span 2}
+.gallery li.wide img{aspect-ratio:2/1}
