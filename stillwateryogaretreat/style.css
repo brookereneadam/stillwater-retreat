@@ -300,3 +300,5 @@ body{overflow-x:clip}
 .video-toggle{position:absolute;right:16px;bottom:16px;width:46px;height:46px;border-radius:50%;border:1px solid rgba(255,255,255,.6);background:rgba(24,48,42,.7);color:#fff;font-size:1rem;line-height:1;cursor:pointer}
 .strip{grid-template-columns:repeat(4,1fr)}
 @media (max-width:900px){.strip{grid-template-columns:1fr 1fr}}
+.feature-grid:has(.lake-video){grid-template-columns:minmax(0,380px) 1fr;gap:56px}
+@media (max-width:900px){.feature-grid:has(.lake-video){grid-template-columns:1fr;gap:32px}.lake-video{width:100%;max-width:270px;margin:0 auto!important}}
