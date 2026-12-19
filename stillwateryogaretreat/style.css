@@ -313,9 +313,9 @@ body{overflow-x:clip}
   .feature-grid .place-photo{width:260px;margin:0 auto}
   .place-photo img{position:static;height:auto}
 }
-/* tall hero video: as tall as the text on desktop, its full natural shape on small screens */
-.lake-video video{aspect-ratio:9/16}
+/* hero video height: lower the second number to make it shorter */
+.lake-video video{aspect-ratio:9/14}
 @media (min-width:901px){
-  .hero-img.lake-video{align-self:stretch}
-  .lake-video video{position:absolute;inset:0;height:100%;aspect-ratio:auto}
+  .hero-img.lake-video{align-self:start}
+  .lake-video video{aspect-ratio:9/15}
 }
