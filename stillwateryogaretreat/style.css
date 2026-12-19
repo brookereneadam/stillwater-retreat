@@ -304,3 +304,10 @@ body{overflow-x:clip}
 @media (max-width:900px){.feature-grid:has(.lake-video){grid-template-columns:220px 1fr;gap:32px}}
 @media (max-width:560px){.feature-grid:has(.lake-video){grid-template-columns:1fr;gap:24px}.lake-video{width:190px;margin:0 auto!important}}
 .lake-video .video-toggle{right:10px;bottom:10px;width:40px;height:40px;font-size:.85rem}
+/* beside the text, the video is as tall as the text */
+@media (min-width:561px){
+  .feature-grid:has(.lake-video){align-items:stretch}
+  .lake-video video{position:absolute;inset:0;height:100%;aspect-ratio:auto}
+  .lake-video + .feature-text>:first-child{margin-top:0}
+  .lake-video + .feature-text>:last-child{margin-bottom:0}
+}
