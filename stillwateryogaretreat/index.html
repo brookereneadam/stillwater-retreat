@@ -200,20 +200,81 @@
     </div>
 
     <h2>Rooms and prices</h2>
-    <p class="muted narrow-p">Prices are per person for the whole retreat. All rooms are double occupancy. The queen rooms have one queen size bed to share, not two single beds, so we encourage you to come with a friend or partner. If you book a shared spot on your own, you'll be paired with another guest, who may be someone you haven't met before. To share with someone you know, ask them to book the same room. You can also book a queen room as a single, but the single price is much higher. Tap a room's photo to see it larger.</p>
-    <div class="table-scroll">
-      <table class="prices">
-        <thead><tr><th scope="col">Room</th><th scope="col">Double, per person</th><th scope="col">Single</th></tr></thead>
-        <tbody>
-          <tr><th scope="row"><div class="room-cell"><button type="button" class="room-photo" data-photos="images/sierra-1.jpg|images/sierra-2.jpg|images/sierra-view.jpg" data-alts="Sierra Room: Queen bed beside a wide window over the lake, under a wood-beamed ceiling|Sierra Room: Queen bed, closet and a window onto the lake|Sierra Room: The view from the bed: pine trees, the lake and mountains" aria-label="See 3 photos of the Sierra Room"><img src="images/sierra-1.jpg" alt="" loading="lazy"><span class="room-count" aria-hidden="true">3 photos</span></button><span class="room-name">Sierra Room<span class="room-desc">The best view in the house, looking straight out over the lake to the mountains. Queen bed.</span></span></div></th><td>$2,200</td><td>$4,000</td></tr>
-          <tr><th scope="row"><div class="room-cell"><button type="button" class="room-photo" data-photos="images/img_0714.jpg" data-alts="Donner Room: Window onto the trees" aria-label="See photo of the Donner Room"><img src="images/img_0714.jpg" alt="" loading="lazy"></button><span class="room-name">Donner Room<span class="room-desc">An upstairs corner room with stunning views of the lake and mountains. Queen bed, closet and dresser.</span></span></div></th><td>$2,200</td><td>$4,000</td></tr>
-          <tr><th scope="row"><div class="room-cell"><button type="button" class="room-photo" data-photos="images/pine-3.jpg|images/pine-1.jpg|images/pine-2.jpg|images/pine-view.jpg|images/img_0708.jpg" data-alts="Ponderosa Pine Room: Queen bed by the window, with a bedside lamp and shelves|Ponderosa Pine Room: Queen bed with a patterned cover in a wood-panelled room|Ponderosa Pine Room: Dresser and a window looking out to the lake|Ponderosa Pine Room: The view from the room: tall pines, the deck and the lake|Ponderosa Pine Room: Window framing pine trees and the lake" aria-label="See 5 photos of the Ponderosa Pine Room"><img src="images/pine-3.jpg" alt="" loading="lazy"><span class="room-count" aria-hidden="true">5 photos</span></button><span class="room-name">Ponderosa Pine Room<span class="room-desc">Cozy, with a view of the lake, tall pines and mountains from deck height. Queen bed.</span></span></div></th><td>$2,100</td><td>$3,800</td></tr>
-          <tr><th scope="row"><div class="room-cell"><button type="button" class="room-photo" data-photos="images/img_0709.jpg" data-alts="Zephyr Room: Window looking straight out at the lake" aria-label="See photo of the Zephyr Room"><img src="images/img_0709.jpg" alt="" loading="lazy"></button><span class="room-name">Zephyr Room<span class="room-desc">Cozy, with a lake view from deck height. Queen bed, dresser and a bookshelf.</span></span></div></th><td>$2,000</td><td>$3,700</td></tr>
-          <tr><th scope="row"><div class="room-cell"><button type="button" class="room-photo" data-photos="images/jasper-2.jpg|images/jasper-1.jpg|images/jasper-3.jpg|images/img_0707.jpg" data-alts="Jasper Room: Queen bed with plaid bedding under a shell lamp|Jasper Room: Queen bed, desk and a window onto the trees|Jasper Room: Queen bed under a wood-beamed ceiling, with a window onto the trees|Jasper Room: Queen bed, plaid curtains and shelves of linens" aria-label="See 4 photos of the Jasper Room"><img src="images/jasper-2.jpg" alt="" loading="lazy"><span class="room-count" aria-hidden="true">4 photos</span></button><span class="room-name">Jasper Room<span class="room-desc">The most spacious room, looking out on granite rocks and pine trees. Queen bed.</span></span></div></th><td>$2,000</td><td>$3,700</td></tr>
-          <tr><th scope="row"><div class="room-cell"><button type="button" class="room-photo" data-photos="images/img_0715.jpg" data-alts="Alpine Room: Two single beds with floral bedspreads" aria-label="See photo of the Alpine Room"><img src="images/img_0715.jpg" alt="" loading="lazy"></button><span class="room-name">Alpine Room<span class="room-desc">A cozy A-frame with two single beds and a view into the trees. Book on your own and share with another guest.</span></span></div></th><td>$1,900</td><td>Not offered</td></tr>
-        </tbody>
-      </table>
-    </div>
+    <p class="muted narrow-p">Prices are per person for the whole retreat. All rooms are double occupancy. The queen rooms have one queen size bed to share, not two single beds, so we encourage you to come with a friend or partner. If you book a shared spot on your own, you'll be paired with another guest, who may be someone you haven't met before. To share with someone you know, ask them to book the same room. You can also book a queen room as a single, but the single price is much higher. Tap any photo to see it larger.</p>
+    <ul class="rooms">
+      <li class="room-card">
+        <div class="room-media" data-photos="images/sierra-1.jpg|images/sierra-2.jpg|images/sierra-view.jpg|images/img_0713.jpg" data-alts="Sierra Room: Queen bed beside a wide window over the lake, under a wood-beamed ceiling|Sierra Room: Queen bed, closet and a window onto the lake|Sierra Room: The view from the bed: pine trees, the lake and mountains|Sierra Room: shared bathroom with double sinks and a separate shower room">
+          <button type="button" class="room-main" data-at="0"><img src="images/sierra-1.jpg" alt="Sierra Room: Queen bed beside a wide window over the lake, under a wood-beamed ceiling" loading="lazy"><span class="room-more">See all 4 photos</span></button>
+          <div class="room-thumbs"><button type="button" data-at="1"><img src="images/sierra-2-small.jpg" alt="Sierra Room: Queen bed, closet and a window onto the lake" loading="lazy"></button><button type="button" data-at="2"><img src="images/sierra-view-small.jpg" alt="Sierra Room: The view from the bed: pine trees, the lake and mountains" loading="lazy"></button><button type="button" data-at="3"><img src="images/img_0713-small.jpg" alt="Sierra Room: shared bathroom with double sinks and a separate shower room" loading="lazy"></button></div>
+        </div>
+        <div class="room-info">
+          <h3>Sierra Room</h3>
+          <p class="room-desc">The best view in the house, looking straight out over the lake to the mountains. Queen bed.</p>
+          <p class="room-bath"><strong>Bathroom:</strong> Shares a bathroom with the Donner and Alpine rooms: double sinks and a separate shower room.</p>
+          <dl class="room-price"><div><dt>Double, per person</dt><dd>$2,200</dd></div><div><dt>Single</dt><dd>$4,000</dd></div></dl>
+        </div>
+      </li>
+      <li class="room-card">
+        <div class="room-media" data-photos="images/donner-1.jpg|images/img_0714.jpg|images/img_0713.jpg" data-alts="Donner Room: Queen bed in the sunlight beside a window over the lake and mountains|Donner Room: Window onto the trees|Donner Room: shared bathroom with double sinks and a separate shower room">
+          <button type="button" class="room-main" data-at="0"><img src="images/donner-1.jpg" alt="Donner Room: Queen bed in the sunlight beside a window over the lake and mountains" loading="lazy"><span class="room-more">See all 3 photos</span></button>
+          <div class="room-thumbs"><button type="button" data-at="1"><img src="images/img_0714-small.jpg" alt="Donner Room: Window onto the trees" loading="lazy"></button><button type="button" data-at="2"><img src="images/img_0713-small.jpg" alt="Donner Room: shared bathroom with double sinks and a separate shower room" loading="lazy"></button></div>
+        </div>
+        <div class="room-info">
+          <h3>Donner Room</h3>
+          <p class="room-desc">An upstairs corner room with stunning views of the lake and mountains. Queen bed, closet and dresser.</p>
+          <p class="room-bath"><strong>Bathroom:</strong> Shares a bathroom with the Sierra and Alpine rooms: double sinks and a separate shower room.</p>
+          <dl class="room-price"><div><dt>Double, per person</dt><dd>$2,200</dd></div><div><dt>Single</dt><dd>$4,000</dd></div></dl>
+        </div>
+      </li>
+      <li class="room-card">
+        <div class="room-media" data-photos="images/pine-3.jpg|images/pine-view.jpg|images/pine-2.jpg|images/img_0705.jpg|images/img_0706.jpg|images/pine-1.jpg|images/img_0708.jpg" data-alts="Ponderosa Pine Room: Queen bed by the window, with a bedside lamp and shelves|Ponderosa Pine Room: The view from the room: tall pines, the deck and the lake|Ponderosa Pine Room: Dresser and a window looking out to the lake|Ponderosa Pine Room: shared bathroom with a tub and shower|Ponderosa Pine Room: shared bathroom with a walk-in shower|Ponderosa Pine Room: Queen bed with a patterned cover in a wood-panelled room|Ponderosa Pine Room: Window framing pine trees and the lake">
+          <button type="button" class="room-main" data-at="0"><img src="images/pine-3.jpg" alt="Ponderosa Pine Room: Queen bed by the window, with a bedside lamp and shelves" loading="lazy"><span class="room-more">See all 7 photos</span></button>
+          <div class="room-thumbs"><button type="button" data-at="1"><img src="images/pine-view-small.jpg" alt="Ponderosa Pine Room: The view from the room: tall pines, the deck and the lake" loading="lazy"></button><button type="button" data-at="2"><img src="images/pine-2-small.jpg" alt="Ponderosa Pine Room: Dresser and a window looking out to the lake" loading="lazy"></button><button type="button" data-at="3"><img src="images/img_0705-small.jpg" alt="Ponderosa Pine Room: shared bathroom with a tub and shower" loading="lazy"></button><button type="button" data-at="4"><img src="images/img_0706-small.jpg" alt="Ponderosa Pine Room: shared bathroom with a walk-in shower" loading="lazy"><span class="room-plus" aria-hidden="true">+2</span></button></div>
+        </div>
+        <div class="room-info">
+          <h3>Ponderosa Pine Room</h3>
+          <p class="room-desc">Cozy, with a view of the lake, tall pines and mountains from deck height. Queen bed.</p>
+          <p class="room-bath"><strong>Bathroom:</strong> Shares two bathrooms with the Zephyr and Jasper rooms: one with a tub and shower, one with a walk-in shower.</p>
+          <dl class="room-price"><div><dt>Double, per person</dt><dd>$2,100</dd></div><div><dt>Single</dt><dd>$3,800</dd></div></dl>
+        </div>
+      </li>
+      <li class="room-card">
+        <div class="room-media" data-photos="images/img_0709.jpg|images/img_0705.jpg|images/img_0706.jpg" data-alts="Zephyr Room: Window looking straight out at the lake|Zephyr Room: shared bathroom with a tub and shower|Zephyr Room: shared bathroom with a walk-in shower">
+          <button type="button" class="room-main" data-at="0"><img src="images/img_0709.jpg" alt="Zephyr Room: Window looking straight out at the lake" loading="lazy"><span class="room-more">See all 3 photos</span></button>
+          <div class="room-thumbs"><button type="button" data-at="1"><img src="images/img_0705-small.jpg" alt="Zephyr Room: shared bathroom with a tub and shower" loading="lazy"></button><button type="button" data-at="2"><img src="images/img_0706-small.jpg" alt="Zephyr Room: shared bathroom with a walk-in shower" loading="lazy"></button></div>
+        </div>
+        <div class="room-info">
+          <h3>Zephyr Room</h3>
+          <p class="room-desc">Cozy, with a lake view from deck height. Queen bed, dresser and a bookshelf.</p>
+          <p class="room-bath"><strong>Bathroom:</strong> Shares two bathrooms with the Ponderosa Pine and Jasper rooms: one with a tub and shower, one with a walk-in shower.</p>
+          <dl class="room-price"><div><dt>Double, per person</dt><dd>$2,000</dd></div><div><dt>Single</dt><dd>$3,700</dd></div></dl>
+        </div>
+      </li>
+      <li class="room-card">
+        <div class="room-media" data-photos="images/jasper-2.jpg|images/jasper-1.jpg|images/img_0707.jpg|images/img_0705.jpg|images/img_0706.jpg|images/jasper-3.jpg" data-alts="Jasper Room: Queen bed with plaid bedding under a shell lamp|Jasper Room: Queen bed, desk and a window onto the trees|Jasper Room: Queen bed, plaid curtains and shelves of linens|Jasper Room: shared bathroom with a tub and shower|Jasper Room: shared bathroom with a walk-in shower|Jasper Room: Queen bed under a wood-beamed ceiling, with a window onto the trees">
+          <button type="button" class="room-main" data-at="0"><img src="images/jasper-2.jpg" alt="Jasper Room: Queen bed with plaid bedding under a shell lamp" loading="lazy"><span class="room-more">See all 6 photos</span></button>
+          <div class="room-thumbs"><button type="button" data-at="1"><img src="images/jasper-1-small.jpg" alt="Jasper Room: Queen bed, desk and a window onto the trees" loading="lazy"></button><button type="button" data-at="2"><img src="images/img_0707-small.jpg" alt="Jasper Room: Queen bed, plaid curtains and shelves of linens" loading="lazy"></button><button type="button" data-at="3"><img src="images/img_0705-small.jpg" alt="Jasper Room: shared bathroom with a tub and shower" loading="lazy"></button><button type="button" data-at="4"><img src="images/img_0706-small.jpg" alt="Jasper Room: shared bathroom with a walk-in shower" loading="lazy"><span class="room-plus" aria-hidden="true">+1</span></button></div>
+        </div>
+        <div class="room-info">
+          <h3>Jasper Room</h3>
+          <p class="room-desc">The most spacious room, looking out on granite rocks and pine trees. Queen bed.</p>
+          <p class="room-bath"><strong>Bathroom:</strong> Shares two bathrooms with the Ponderosa Pine and Zephyr rooms: one with a tub and shower, one with a walk-in shower.</p>
+          <dl class="room-price"><div><dt>Double, per person</dt><dd>$2,000</dd></div><div><dt>Single</dt><dd>$3,700</dd></div></dl>
+        </div>
+      </li>
+      <li class="room-card">
+        <div class="room-media" data-photos="images/img_0715.jpg|images/img_0713.jpg" data-alts="Alpine Room: Two single beds with floral bedspreads|Alpine Room: shared bathroom with double sinks and a separate shower room">
+          <button type="button" class="room-main" data-at="0"><img src="images/img_0715.jpg" alt="Alpine Room: Two single beds with floral bedspreads" loading="lazy"><span class="room-more">See all 2 photos</span></button>
+          <div class="room-thumbs"><button type="button" data-at="1"><img src="images/img_0713-small.jpg" alt="Alpine Room: shared bathroom with double sinks and a separate shower room" loading="lazy"></button></div>
+        </div>
+        <div class="room-info">
+          <h3>Alpine Room</h3>
+          <p class="room-desc">A cozy A-frame with two single beds and a view into the trees. Book on your own and share with another guest.</p>
+          <p class="room-bath"><strong>Bathroom:</strong> Shares a bathroom with the Sierra and Donner rooms: double sinks and a separate shower room.</p>
+          <dl class="room-price"><div><dt>Double, per person</dt><dd>$1,900</dd></div><div><dt>Single</dt><dd>Not offered</dd></div></dl>
+        </div>
+      </li>
+    </ul>
     <p class="muted small">Early bird: book by March 1, 2027 and take $200 off any room.</p>
 
     <div class="cards two">
@@ -317,18 +378,19 @@
     lbImg.src = photos[at].src; lbImg.alt = photos[at].alt;
     lbCount.textContent = (at + 1) + ' of ' + photos.length;
   };
-  const openPhotos = (button, list) => {
+  const openPhotos = (button, list, start = 0) => {
     opener = button; photos = list;
     lbNav.hidden = list.length < 2;
-    show(0);
+    show(start);
     lb.showModal();
   };
   document.querySelectorAll('.gallery button').forEach(b => b.addEventListener('click', () =>
     openPhotos(b, [{src: b.dataset.full, alt: b.querySelector('img').alt}])));
-  document.querySelectorAll('button.room-photo').forEach(b => b.addEventListener('click', () => {
-    const alts = b.dataset.alts.split('|');
-    openPhotos(b, b.dataset.photos.split('|').map((src, i) => ({src, alt: alts[i]})));
-  }));
+  document.querySelectorAll('.room-media').forEach(m => {
+    const alts = m.dataset.alts.split('|');
+    const list = m.dataset.photos.split('|').map((src, i) => ({src, alt: alts[i]}));
+    m.querySelectorAll('button').forEach(b => b.addEventListener('click', () => openPhotos(b, list, +b.dataset.at)));
+  });
   lb.querySelector('.lb-prev').addEventListener('click', () => show(at - 1));
   lb.querySelector('.lb-next').addEventListener('click', () => show(at + 1));
   lb.addEventListener('keydown', e => {
