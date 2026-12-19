@@ -287,3 +287,5 @@ body{overflow-x:clip}
   .room-thumbs{order:3;padding:24px 20px 40px;gap:8px}
 }
 .room-main img[src*="donner-1"]{object-position:62% 50%}
+.book-ways strong{font-weight:500}
+.book-ways{margin-bottom:16px}
