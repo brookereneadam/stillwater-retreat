@@ -229,3 +229,14 @@ h3{font-size:1.45rem}
 .steps li::before{content:counter(step);flex:none;width:32px;height:32px;border-radius:50%;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.5);display:flex;align-items:center;justify-content:center;font-family:var(--serif);font-size:1.2rem;line-height:1}
 .steps li span{padding-top:3px}
 .join .join-note{font-size:1rem;color:#d6e6ea;margin:18px 0 0}
+
+/* room photos open a small set in the lightbox */
+button.room-photo{position:relative;padding:0;font:inherit;cursor:zoom-in}
+.room-photo .room-count{position:absolute;left:0;right:0;bottom:0;padding:2px 4px;background:rgba(24,48,42,.78);color:#fff;font-size:.68rem;letter-spacing:.02em;text-transform:none}
+.lightbox:has(.lb-nav:not([hidden])) img{max-height:calc(86vh - 80px);margin:0 auto}
+.lb-nav{display:flex;align-items:center;justify-content:center;gap:18px;padding:10px 0;color:#fff}
+.lb-nav[hidden]{display:none}
+.lb-nav button{width:46px;height:46px;border-radius:50%;border:1px solid rgba(255,255,255,.6);background:rgba(24,48,42,.85);color:#fff;font-size:1.6rem;line-height:1;cursor:pointer}
+.lb-nav button:focus-visible{outline:2px solid #fff;outline-offset:3px}
+button.room-photo:has(.room-count) img{object-position:50% 78%}
+button.room-photo img{position:absolute;inset:0}
